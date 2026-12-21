@@ -340,6 +340,58 @@
                 <!-- Projects List Container -->
                 <div class="flex flex-col border-t border-white/10">
 
+                    <!-- Project 13: HidraGIS — Flood Early Warning -->
+                    <div class="project-accordion group border-b border-white/10 overflow-hidden transition-colors duration-500">
+                        <button class="project-header w-full py-16 flex flex-col md:flex-row justify-between items-start md:items-center text-left transition-colors duration-500 outline-none">
+                            <h3 class="font-headline text-4xl md:text-6xl text-white group-hover:text-[#8c8c8c] transition-colors duration-300">
+                                <span data-i18n="work.project13.title">HidraGIS — Flood Early Warning</span></h3>
+                            <div class="w-full md:w-auto flex items-center justify-between md:justify-start gap-8 mt-4 md:mt-0">
+                                <span class="font-body text-sm text-neutral-500 uppercase tracking-widest group-hover:text-white transition-colors duration-300" data-i18n="work.project13.meta">Research Group / 2026</span>
+                                <svg class="ico text-white transform transition-transform duration-300 group-hover:rotate-180 group-hover:text-[#8c8c8c]" aria-hidden="true"><use href="#i-expand_more"/></svg>
+                            </div>
+                        </button>
+                        <div class="project-content h-0 overflow-hidden">
+                            <div class="pb-12 pt-0 px-0 md:px-8">
+                                <div class="mb-12 max-w-3xl">
+                                    <p class="font-body text-lg text-neutral-300 leading-relaxed mb-6" data-i18n="work.project13.desc">
+                                        The flood early-warning system of the GIDAS research group for La Plata, built in a three-person team. I build the pipeline that turns sensor readings into public alerts: telemetry ingestion on the OGC SensorThings standard, a threshold engine and CAP-format alerts. I also built the flood model on ANUGA, calibrated against the April 2013 flood, and the operations interfaces for Civil Defense, shelters and crews.
+                                    </p>
+                                    <div class="flex flex-wrap gap-4 mb-6">
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Python</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">React</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">OGC SensorThings</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">ANUGA</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Docker</span>
+                                    </div>
+                                </div>
+                                <div class="w-full overflow-hidden pb-4 cursor-none relative group/carousel">
+                                    <div class="flex gap-6 min-w-max">
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/hidragis/hidragis-1.webp" loading="lazy" alt="Citizen alert: time to leave" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/hidragis/hidragis-2.webp" loading="lazy" alt="Intelligence overview" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/hidragis/hidragis-3.webp" loading="lazy" alt="Criticality by neighbourhood" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/hidragis/hidragis-4.webp" loading="lazy" alt="Crews and staffing" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/hidragis/hidragis-5.webp" loading="lazy" alt="Funds panel" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="mt-3 flex items-center justify-center gap-2 font-body text-xs text-neutral-500/60 uppercase tracking-widest select-none pointer-events-none">
+                                    <svg class="ico" style="font-size:0.9rem" aria-hidden="true"><use href="#i-open_in_full"/></svg>
+                                    <span class="carousel-hint-mobile" data-i18n="work.tapToEnlarge">Tap to enlarge</span>
+                                    <span class="carousel-hint-desktop" data-i18n="work.clickToEnlarge">Click to enlarge</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Project 7: Braingent STO — Agentic OS -->
                     <div class="project-accordion group border-b border-white/10 overflow-hidden transition-colors duration-500">
                         <button class="project-header w-full py-16 flex flex-col md:flex-row justify-between items-start md:items-center text-left transition-colors duration-500 outline-none">
@@ -380,6 +432,210 @@
                                         </div>
                                         <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
                                             <img src="./assets/img/projects/braingent/braingent-3-memoria.webp" loading="lazy" alt="Braingent terminal UI memory" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="mt-3 flex items-center justify-center gap-2 font-body text-xs text-neutral-500/60 uppercase tracking-widest select-none pointer-events-none">
+                                    <svg class="ico" style="font-size:0.9rem" aria-hidden="true"><use href="#i-open_in_full"/></svg>
+                                    <span class="carousel-hint-mobile" data-i18n="work.tapToEnlarge">Tap to enlarge</span>
+                                    <span class="carousel-hint-desktop" data-i18n="work.clickToEnlarge">Click to enlarge</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 14: Lifestyle — Notes and Knowledge -->
+                    <div class="project-accordion group border-b border-white/10 overflow-hidden transition-colors duration-500">
+                        <button class="project-header w-full py-16 flex flex-col md:flex-row justify-between items-start md:items-center text-left transition-colors duration-500 outline-none">
+                            <h3 class="font-headline text-4xl md:text-6xl text-white group-hover:text-[#8c8c8c] transition-colors duration-300">
+                                <span data-i18n="work.project14.title">Lifestyle — Notes &amp; Knowledge</span></h3>
+                            <div class="w-full md:w-auto flex items-center justify-between md:justify-start gap-8 mt-4 md:mt-0">
+                                <span class="font-body text-sm text-neutral-500 uppercase tracking-widest group-hover:text-white transition-colors duration-300" data-i18n="work.project14.meta">Desktop &amp; Android / 2026</span>
+                                <svg class="ico text-white transform transition-transform duration-300 group-hover:rotate-180 group-hover:text-[#8c8c8c]" aria-hidden="true"><use href="#i-expand_more"/></svg>
+                            </div>
+                        </button>
+                        <div class="project-content h-0 overflow-hidden">
+                            <div class="pb-12 pt-0 px-0 md:px-8">
+                                <div class="mb-12 max-w-3xl">
+                                    <p class="font-body text-lg text-neutral-300 leading-relaxed mb-6" data-i18n="work.project14.desc">
+                                        A notes and personal-knowledge app for desktop and Android, in the space of Obsidian, Notion and Logseq: plain-markdown notes, database views, habit tracking and its own sync. It opens existing Obsidian vaults as they are, with no migration. 470 commits in two months.
+                                    </p>
+                                    <div class="flex flex-wrap gap-4 mb-6">
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">TypeScript</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">React</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Rust</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Tauri</span>
+                                    </div>
+                                </div>
+                                <div class="w-full overflow-hidden pb-4 cursor-none relative group/carousel">
+                                    <div class="flex gap-6 min-w-max">
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/lifestyle/lifestyle-1.webp" loading="lazy" alt="Lifestyle home" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/lifestyle/lifestyle-2.webp" loading="lazy" alt="A note with its properties" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/lifestyle/lifestyle-3.webp" loading="lazy" alt="Database view" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/lifestyle/lifestyle-4.webp" loading="lazy" alt="Habit statistics" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="mt-3 flex items-center justify-center gap-2 font-body text-xs text-neutral-500/60 uppercase tracking-widest select-none pointer-events-none">
+                                    <svg class="ico" style="font-size:0.9rem" aria-hidden="true"><use href="#i-open_in_full"/></svg>
+                                    <span class="carousel-hint-mobile" data-i18n="work.tapToEnlarge">Tap to enlarge</span>
+                                    <span class="carousel-hint-desktop" data-i18n="work.clickToEnlarge">Click to enlarge</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 15: TTT — Open Source Contributions -->
+                    <div class="project-accordion group border-b border-white/10 overflow-hidden transition-colors duration-500">
+                        <button class="project-header w-full py-16 flex flex-col md:flex-row justify-between items-start md:items-center text-left transition-colors duration-500 outline-none">
+                            <h3 class="font-headline text-4xl md:text-6xl text-white group-hover:text-[#8c8c8c] transition-colors duration-300">
+                                <span data-i18n="work.project15.title">TTT — Open Source</span></h3>
+                            <div class="w-full md:w-auto flex items-center justify-between md:justify-start gap-8 mt-4 md:mt-0">
+                                <span class="font-body text-sm text-neutral-500 uppercase tracking-widest group-hover:text-white transition-colors duration-300" data-i18n="work.project15.meta">Open Source / 2026</span>
+                                <svg class="ico text-white transform transition-transform duration-300 group-hover:rotate-180 group-hover:text-[#8c8c8c]" aria-hidden="true"><use href="#i-expand_more"/></svg>
+                            </div>
+                        </button>
+                        <div class="project-content h-0 overflow-hidden">
+                            <div class="pb-12 pt-0 px-0 md:px-8">
+                                <div class="mb-12 max-w-3xl">
+                                    <p class="font-body text-lg text-neutral-300 leading-relaxed mb-6" data-i18n="work.project15.desc">
+                                        22 merged pull requests to TTT, an open-source terminal code editor with more than 1,200 GitHub stars: fixes to the integrated terminal, language-server support and the plugin runtime, plus a welcome page, Git clone and a folder browser.
+                                    </p>
+                                    <div class="flex flex-wrap gap-4 mb-6">
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Go</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">LSP</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Terminal UI</span>
+                                    </div>
+                                    <div class="flex items-center gap-6 flex-wrap">
+                                        <a href="https://github.com/eugenioenko/ttt/pulls?q=is%3Apr+is%3Amerged+author%3ASimonOcampo1" target="_blank"
+                                            class="inline-flex items-center gap-2 text-neutral-500 border-b border-neutral-500/50 pb-1 hover:text-white hover:border-white transition-colors text-sm uppercase tracking-widest font-body">
+                                            <span data-i18n="work.viewPrs">View Pull Requests</span>
+                                            <svg class="ico text-sm" aria-hidden="true"><use href="#i-open_in_new"/></svg>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="w-full overflow-hidden pb-4 cursor-none relative group/carousel">
+                                    <div class="flex gap-6 min-w-max">
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/ttt/ttt-1.webp" loading="lazy" alt="TTT editor" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/ttt/ttt-2.webp" loading="lazy" alt="TTT with the Bauhaus theme" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/ttt/ttt-3.webp" loading="lazy" alt="TTT with the Phosphor Amber theme" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="mt-3 flex items-center justify-center gap-2 font-body text-xs text-neutral-500/60 uppercase tracking-widest select-none pointer-events-none">
+                                    <svg class="ico" style="font-size:0.9rem" aria-hidden="true"><use href="#i-open_in_full"/></svg>
+                                    <span class="carousel-hint-mobile" data-i18n="work.tapToEnlarge">Tap to enlarge</span>
+                                    <span class="carousel-hint-desktop" data-i18n="work.clickToEnlarge">Click to enlarge</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 9: Academic Generator — RAG -->
+                    <div class="project-accordion group border-b border-white/10 overflow-hidden transition-colors duration-500">
+                        <button class="project-header w-full py-16 flex flex-col md:flex-row justify-between items-start md:items-center text-left transition-colors duration-500 outline-none">
+                            <h3 class="font-headline text-4xl md:text-6xl text-white group-hover:text-[#8c8c8c] transition-colors duration-300">
+                                <span data-i18n="work.project9.title">Academic Generator — RAG</span></h3>
+                            <div class="w-full md:w-auto flex items-center justify-between md:justify-start gap-8 mt-4 md:mt-0">
+                                <span class="font-body text-sm text-neutral-500 uppercase tracking-widest group-hover:text-white transition-colors duration-300" data-i18n="work.project9.meta">Data Science / 2026</span>
+                                <svg class="ico text-white transform transition-transform duration-300 group-hover:rotate-180 group-hover:text-[#8c8c8c]" aria-hidden="true"><use href="#i-expand_more"/></svg>
+                            </div>
+                        </button>
+                        <div class="project-content h-0 overflow-hidden">
+                            <div class="pb-12 pt-0 px-0 md:px-8">
+                                <div class="mb-12 max-w-3xl">
+                                    <p class="font-body text-lg text-neutral-300 leading-relaxed mb-6" data-i18n="work.project9.desc">
+                                        A retrieval-augmented generation system that crosses a relational database holding real academic records with a vector store of the degree syllabus. It writes study plans, trajectory reports and elective recommendations that cite concrete subjects and grades instead of inventing them.
+                                    </p>
+                                    <div class="flex flex-wrap gap-4 mb-6">
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Python</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">SQLite</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Chroma</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Ollama</span>
+                                    </div>
+                                    <div class="flex items-center gap-6 flex-wrap">
+                                        <a href="https://github.com/SimonOcampo1/generador-academico-rag" target="_blank"
+                                            class="inline-flex items-center gap-2 text-neutral-500 border-b border-neutral-500/50 pb-1 hover:text-white hover:border-white transition-colors text-sm uppercase tracking-widest font-body">
+                                            <span data-i18n="work.viewOnGithub">View on GitHub</span>
+                                            <svg class="ico text-sm" aria-hidden="true"><use href="#i-open_in_new"/></svg>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="w-full overflow-hidden pb-4 cursor-none relative group/carousel">
+                                    <div class="flex gap-6 min-w-max">
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/rag/rag-1-app.webp" loading="lazy" alt="RAG web app" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/rag/rag-2-pipeline.webp" loading="lazy" alt="RAG pipeline" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/rag/rag-3-clustering.webp" loading="lazy" alt="Student clustering" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/rag/rag-4-radar.webp" loading="lazy" alt="Area radar" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/rag/rag-5-aporte.webp" loading="lazy" alt="RAG contribution" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/rag/rag-6-avance.webp" loading="lazy" alt="Yearly progress" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="mt-3 flex items-center justify-center gap-2 font-body text-xs text-neutral-500/60 uppercase tracking-widest select-none pointer-events-none">
+                                    <svg class="ico" style="font-size:0.9rem" aria-hidden="true"><use href="#i-open_in_full"/></svg>
+                                    <span class="carousel-hint-mobile" data-i18n="work.tapToEnlarge">Tap to enlarge</span>
+                                    <span class="carousel-hint-desktop" data-i18n="work.clickToEnlarge">Click to enlarge</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 16: PadelMatch — Final Engineering Project -->
+                    <div class="project-accordion group border-b border-white/10 overflow-hidden transition-colors duration-500">
+                        <button class="project-header w-full py-16 flex flex-col md:flex-row justify-between items-start md:items-center text-left transition-colors duration-500 outline-none">
+                            <h3 class="font-headline text-4xl md:text-6xl text-white group-hover:text-[#8c8c8c] transition-colors duration-300">
+                                <span data-i18n="work.project16.title">PadelMatch — Padel Matchmaking</span></h3>
+                            <div class="w-full md:w-auto flex items-center justify-between md:justify-start gap-8 mt-4 md:mt-0">
+                                <span class="font-body text-sm text-neutral-500 uppercase tracking-widest group-hover:text-white transition-colors duration-300" data-i18n="work.project16.meta">Mobile App / 2026</span>
+                                <svg class="ico text-white transform transition-transform duration-300 group-hover:rotate-180 group-hover:text-[#8c8c8c]" aria-hidden="true"><use href="#i-expand_more"/></svg>
+                            </div>
+                        </button>
+                        <div class="project-content h-0 overflow-hidden">
+                            <div class="pb-12 pt-0 px-0 md:px-8">
+                                <div class="mb-12 max-w-3xl">
+                                    <p class="font-body text-lg text-neutral-300 leading-relaxed mb-6" data-i18n="work.project16.desc">
+                                        The final engineering project: a mobile app that matches amateur padel players by official category, built in a five-person team. I built the venue-manager side: occupancy dashboard, absence reports, notifications and password recovery.
+                                    </p>
+                                    <div class="flex flex-wrap gap-4 mb-6">
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">React Native</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Django REST</span>
+                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">PostgreSQL</span>
+                                    </div>
+                                </div>
+                                <div class="w-full overflow-hidden pb-4 cursor-none relative group/carousel">
+                                    <div class="flex gap-6 min-w-max">
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/padelmatch/padelmatch-1.webp" loading="lazy" alt="Home, match detail and notifications" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/padelmatch/padelmatch-2.webp" loading="lazy" alt="Search, my matches and profile" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
+                                        </div>
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
+                                            <img src="./assets/img/projects/padelmatch/padelmatch-3.webp" loading="lazy" alt="Venue occupancy dashboard" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
                                         </div>
                                     </div>
                                 </div>
@@ -449,67 +705,6 @@
                                         </div>
                                         <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
                                             <img src="./assets/img/projects/mlestudio/ml-7-terminal-python.webp" loading="lazy" alt="Python running in the browser" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
-                                        </div>
-                                    </div>
-                                </div>
-                                <p class="mt-3 flex items-center justify-center gap-2 font-body text-xs text-neutral-500/60 uppercase tracking-widest select-none pointer-events-none">
-                                    <svg class="ico" style="font-size:0.9rem" aria-hidden="true"><use href="#i-open_in_full"/></svg>
-                                    <span class="carousel-hint-mobile" data-i18n="work.tapToEnlarge">Tap to enlarge</span>
-                                    <span class="carousel-hint-desktop" data-i18n="work.clickToEnlarge">Click to enlarge</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 9: Academic Generator — RAG -->
-                    <div class="project-accordion group border-b border-white/10 overflow-hidden transition-colors duration-500">
-                        <button class="project-header w-full py-16 flex flex-col md:flex-row justify-between items-start md:items-center text-left transition-colors duration-500 outline-none">
-                            <h3 class="font-headline text-4xl md:text-6xl text-white group-hover:text-[#8c8c8c] transition-colors duration-300">
-                                <span data-i18n="work.project9.title">Academic Generator — RAG</span></h3>
-                            <div class="w-full md:w-auto flex items-center justify-between md:justify-start gap-8 mt-4 md:mt-0">
-                                <span class="font-body text-sm text-neutral-500 uppercase tracking-widest group-hover:text-white transition-colors duration-300" data-i18n="work.project9.meta">Data Science / 2026</span>
-                                <svg class="ico text-white transform transition-transform duration-300 group-hover:rotate-180 group-hover:text-[#8c8c8c]" aria-hidden="true"><use href="#i-expand_more"/></svg>
-                            </div>
-                        </button>
-                        <div class="project-content h-0 overflow-hidden">
-                            <div class="pb-12 pt-0 px-0 md:px-8">
-                                <div class="mb-12 max-w-3xl">
-                                    <p class="font-body text-lg text-neutral-300 leading-relaxed mb-6" data-i18n="work.project9.desc">
-                                        A retrieval-augmented generation system that crosses a relational database holding real academic records with a vector store of the degree syllabus. It writes study plans, trajectory reports and elective recommendations that cite concrete subjects and grades instead of inventing them.
-                                    </p>
-                                    <div class="flex flex-wrap gap-4 mb-6">
-                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Python</span>
-                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">SQLite</span>
-                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Chroma</span>
-                                        <span class="px-4 py-2 border border-[#8c8c8c]/30 rounded-full text-xs text-[#8c8c8c] uppercase tracking-widest">Ollama</span>
-                                    </div>
-                                    <div class="flex items-center gap-6 flex-wrap">
-                                        <a href="https://github.com/SimonOcampo1/generador-academico-rag" target="_blank"
-                                            class="inline-flex items-center gap-2 text-neutral-500 border-b border-neutral-500/50 pb-1 hover:text-white hover:border-white transition-colors text-sm uppercase tracking-widest font-body">
-                                            <span data-i18n="work.viewOnGithub">View on GitHub</span>
-                                            <svg class="ico text-sm" aria-hidden="true"><use href="#i-open_in_new"/></svg>
-                                        </a>
-                                    </div>
-                                </div>
-                                <div class="w-full overflow-hidden pb-4 cursor-none relative group/carousel">
-                                    <div class="flex gap-6 min-w-max">
-                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
-                                            <img src="./assets/img/projects/rag/rag-1-app.webp" loading="lazy" alt="RAG web app" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
-                                        </div>
-                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
-                                            <img src="./assets/img/projects/rag/rag-2-pipeline.webp" loading="lazy" alt="RAG pipeline" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
-                                        </div>
-                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
-                                            <img src="./assets/img/projects/rag/rag-3-clustering.webp" loading="lazy" alt="Student clustering" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
-                                        </div>
-                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
-                                            <img src="./assets/img/projects/rag/rag-4-radar.webp" loading="lazy" alt="Area radar" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
-                                        </div>
-                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
-                                            <img src="./assets/img/projects/rag/rag-5-aporte.webp" loading="lazy" alt="RAG contribution" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
-                                        </div>
-                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
-                                            <img src="./assets/img/projects/rag/rag-6-avance.webp" loading="lazy" alt="Yearly progress" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
                                         </div>
                                     </div>
                                 </div>
