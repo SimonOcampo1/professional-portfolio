@@ -891,7 +891,7 @@ const lightboxNextIcon = document.querySelector('#lightbox-next .ico');
 let currentMediaItems = [];
 let currentMediaIndex = -1;
 
-function renderLightboxMedia(src, type) {
+function renderLightboxMedia(src, type, poster) {
     if (!lightboxContent) return;
     lightboxContent.innerHTML = '';
     
@@ -904,6 +904,7 @@ function renderLightboxMedia(src, type) {
     } else if (type === 'video') {
         const video = document.createElement('video');
         video.src = src;
+        if (poster) video.poster = poster;
         video.controls = true;
         video.autoplay = false;
         video.loop = false;
@@ -944,14 +945,14 @@ function openLightbox(cardElement) {
     currentMediaItems = siblingCards.map(card => {
         const video = card.querySelector('video');
         const image = card.querySelector('img');
-        if (video) return { src: video.src, type: 'video' };
+        if (video) return { src: video.src, type: 'video', poster: video.poster };
         if (image) return { src: image.src, type: 'image' };
         return null;
     }).filter(Boolean);
 
     currentMediaIndex = siblingCards.indexOf(cardElement);
     if (currentMediaIndex < 0 || !currentMediaItems[currentMediaIndex]) return;
-    renderLightboxMedia(currentMediaItems[currentMediaIndex].src, currentMediaItems[currentMediaIndex].type);
+    renderLightboxMedia(currentMediaItems[currentMediaIndex].src, currentMediaItems[currentMediaIndex].type, currentMediaItems[currentMediaIndex].poster);
     updateLightboxNavigationVisibility();
     syncLightboxNavDirection();
 
@@ -980,7 +981,7 @@ function navigateLightbox(step) {
     if (!currentMediaItems.length) return;
     currentMediaIndex = (currentMediaIndex + step + currentMediaItems.length) % currentMediaItems.length;
     const media = currentMediaItems[currentMediaIndex];
-    renderLightboxMedia(media.src, media.type);
+    renderLightboxMedia(media.src, media.type, media.poster);
 }
 
 lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });

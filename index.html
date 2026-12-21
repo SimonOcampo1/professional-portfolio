@@ -366,6 +366,15 @@
                                 </div>
                                 <div class="w-full overflow-hidden pb-4 cursor-none relative group/carousel">
                                     <div class="flex gap-6 min-w-max">
+                                        <!-- Video: simulacro demo, 720p (~23 MB); preload none so the page downloads nothing until it is opened -->
+                                        <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 flex items-center justify-center border border-white/5 cursor-pointer group" onclick="openLightbox(this)">
+                                            <video src="./assets/img/projects/hidragis/hidragis-demo.mp4" poster="./assets/img/projects/hidragis/hidragis-demo-poster.webp" aria-label="HidraGIS demo: flood drill over the Gato stream" class="w-full h-full object-cover rounded-[2rem]" muted playsinline preload="none"></video>
+                                            <span class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                                <span class="w-12 h-12 rounded-full border border-white/40 bg-black/30 text-white inline-flex items-center justify-center">
+                                                    <svg class="ico text-xl" aria-hidden="true"><use href="#i-play_arrow"/></svg>
+                                                </span>
+                                            </span>
+                                        </div>
                                         <div class="w-[85vw] aspect-video md:w-[600px] bg-neutral-800 rounded-[2rem] overflow-hidden relative shrink-0 cursor-pointer group" onclick="openLightbox(this)">
                                             <img src="./assets/img/projects/hidragis/hidragis-1.webp" loading="lazy" alt="Citizen alert: time to leave" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity rounded-[2rem]">
                                         </div>
