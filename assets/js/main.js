@@ -438,8 +438,8 @@ gsap.matchMedia().add("(min-width: 768px)", () => {
 const translations = {
     en: {
         'nav.menu': 'MENU', 'nav.work': 'WORK', 'nav.research': 'RESEARCH', 'nav.about': 'ABOUT', 'nav.contact': 'CONTACT', 'nav.close': 'CLOSE',
-        'hero.title1': 'SIMÓN', 'hero.title2': 'OCAMPO', 'hero.role1': 'Systems Analyst', 'hero.role2': 'Systems Engineering Student',
-        'hero.role3': 'Full Stack Developer', 'hero.role': 'Specializing in scalable web architectures and accessible software solutions. Independent Researcher in Philosophy & Theology.',
+        'hero.title1': 'SIMÓN', 'hero.title2': 'OCAMPO', 'hero.role1': 'Systems Engineer', 'hero.role2': 'Full Stack Developer',
+        'hero.role3': 'Full Stack Developer', 'hero.role': 'Scalable web architectures, accessible software and agentic workflows. Independent researcher in philosophy of religion.',
         'hero.available': 'Available for work', 'work.title': 'Selected Works', 'work.archive': 'View All', 'work.collapse': 'View Less',
         'mobile.about': 'About Me',
         'work.project1.title': 'Software for the Visually Impaired', 'work.project1.meta': 'Software Development / 2023-Present',
@@ -509,8 +509,8 @@ const translations = {
     },
     es: {
         'nav.menu': 'MENÚ', 'nav.work': 'PROYECTOS', 'nav.research': 'ACADEMIA', 'nav.about': 'PERFIL', 'nav.contact': 'CONTACTO', 'nav.close': 'CERRAR',
-        'hero.title1': 'SIMÓN', 'hero.title2': 'OCAMPO', 'hero.role1': 'Analista de Sistemas', 'hero.role2': 'Estudiante de Ingeniería de Sistemas',
-        'hero.role3': 'Desarrollador Full Stack', 'hero.role': 'Especializado en arquitecturas web escalables y soluciones de software accesible. Investigador independiente en Filosofía y Teología.',
+        'hero.title1': 'SIMÓN', 'hero.title2': 'OCAMPO', 'hero.role1': 'Ingeniero en Sistemas', 'hero.role2': 'Desarrollador Full Stack',
+        'hero.role3': 'Desarrollador Full Stack', 'hero.role': 'Arquitecturas web escalables, software accesible y flujos de trabajo con agentes. Investigador independiente en filosofía de la religión.',
         'hero.available': 'Disponible para trabajar', 'work.title': 'Trabajos Seleccionados', 'work.archive': 'Ver Todos', 'work.collapse': 'Ver Menos',
         'mobile.about': 'Sobre Mí',
         'work.project1.title': 'Software para No-videntes', 'work.project1.meta': 'Desarrollo de Software / 2023-Presente',
